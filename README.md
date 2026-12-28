@@ -17,21 +17,21 @@ A simple and user-friendly Expense Tracker application built with **Flutter**. T
 
 ### budget
 
-![statistics](screenshot/budget.png.png)
+![budget](screenshot/budget.png.png)
 
 ### profile
 
-![statistics](screenshot/profile.png.png)
+![profile](screenshot/profile.png.png)
 
 
 ### add expense
 
-![statistics](screenshot/addexpense.png)
+![addexpense](screenshot/addexpense.png)
 
 
 ### update/edit ecxpense
 
-![statistics](screenshot/update.png)
+![update](screenshot/update.png)
 
 | Home | Transactions | Statistics |
 |---|---|---|
