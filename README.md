@@ -13,7 +13,7 @@ A simple and user-friendly Expense Tracker application built with **Flutter**. T
 
 ### statistics 
 
-![statistics](screenshot/statistics.png.png)
+![statistics](screenshot/statistics.png)
 
 ### budget
 
